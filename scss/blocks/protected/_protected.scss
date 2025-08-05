@@ -1,0 +1,64 @@
+.protected {
+    &__wrapper {
+        padding: clamp(2.5rem, 0.532rem + 8.4vw, 4.563rem) 0 21px; // 73px to 40px
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__content {
+        display: flex;
+        gap: 32px;
+        align-items: center;
+        border-radius: 30px;
+        padding: clamp(1.563rem, 0.966rem + 2.54vw, 2.188rem) clamp(1.563rem, 1.205rem + 1.53vw, 1.938rem); // 35px to 25px, 31px to 25px
+        box-shadow: 0 39px 37px 0 $color-shadow-changelog;
+        background: $color-bwhite;
+    }
+
+    &__img {
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(1.063rem, 0.526rem + 2.29vw, 1.625rem); //26px to 17px
+        align-items: start;
+
+        &-title {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        &-input {
+            border: 1px solid $color-mint;
+            border-radius: clamp(0.75rem, 0.511rem + 1.02vw, 1rem); // 16px to 12px
+            padding: clamp(1.25rem, 0.654rem + 2.54vw, 1.875rem) clamp(1.25rem, 1.071rem + 0.76vw, 1.438rem); // 30px to 20px, 23px to 20px
+            width: clamp(28.75rem, 20.964rem + 16.22vw, 35.563rem); // 569px to 460px
+            font-family: $font-submain;
+            font-style: italic;
+            font-weight: 400;
+            font-size: clamp(0.938rem, 0.759rem + 0.76vw, 1.125rem); // 18px to 15px
+            color: $color-place-holder;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__img {
+            display: none;
+        }
+
+        &__content {
+            width: 100%;
+        }
+
+        &__form {
+            width: 100%;
+            &-input {
+                width: 100%;
+            }
+        }
+    }
+}

@@ -1,0 +1,73 @@
+.subscribe {
+    padding: clamp(2.5rem, -0.389rem + 12.33vw, 7.5rem) 0 0; // 120px to 40px
+
+    &__wrapper {
+        background: url("../img/bg-subscribe.png") center / cover no-repeat;
+        padding: clamp(1.875rem, -0.833rem + 11.56vw, 6.563rem) clamp(1.875rem, 0.394rem + 6.32vw, 4.438rem); // 105px to 30px, 71px to 30px
+        border-radius: clamp(1rem, 0.165rem + 3.56vw, 1.875rem); // 30px to 16px
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        h2 {
+            color: $color-bwhite;
+            max-width: 357px;
+        }
+    }
+
+    &__form {
+        display: flex;
+        gap: 6px;
+
+        input {
+            border-radius: clamp(0.75rem, 0.511rem + 1.02vw, 1rem); // 16px to 12px
+            font-family: $font-submain;
+            background: $color-bwhite;
+            font-style: italic;
+            font-weight: 400;
+            font-size: clamp(0.875rem, 0.636rem + 1.02vw, 1.125rem); // 18px to 14px
+            color: $color-place-holder;
+            padding: clamp(1.25rem, 0.773rem + 2.04vw, 1.75rem) 23px; // 28px to 20px
+            width: 349px;
+        }
+
+        button {
+            &::after {
+                content: "";
+                display: none;
+            }
+        }
+    }
+
+    @media (max-width: 1024px) {
+        &__wrapper {
+            flex-direction: column;
+            align-items: start;
+            gap: 20px;
+
+            h2 {
+                max-width: none;
+            }
+        }
+
+        &__form {
+            justify-content: space-between;
+            width: 100%;
+
+            input {
+                width: 100%;
+            }
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__form {
+            flex-direction: column;
+            gap: clamp(0.438rem, -0.04rem + 2.04vw, 0.938rem); // 15px to 7px
+
+            button {
+                align-self: start;
+            }
+        }
+    }
+}

@@ -1,0 +1,43 @@
+.banners {
+    &__wrapper {
+        padding: clamp(2.5rem, 0.536rem + 8.38vw, 10.75rem) 0; // 172px to 40px
+    }
+
+    &__list {
+        display: flex;
+        gap: 36px;
+        justify-content: space-between;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    &__item {
+        border-radius: 30px;
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+        position: relative;
+        width: 100%;
+        max-width: clamp(21.563rem, 9.356rem + 52.08vw, 42.688rem); // 683px to 345px
+
+        &:first-child {
+            p,
+            h3 {
+                color: $color-white;
+            }
+        }
+
+        &-text {
+            position: absolute;
+            top: clamp(3.125rem, 0.994rem + 9.09vw, 6.813rem); // 109px to 50px
+            left: clamp(1.875rem, 0.972rem + 3.85vw, 3.438rem); // 55px to 30px
+            max-width: clamp(11.875rem, 8.697rem + 13.56vw, 17.375rem);  // 278px to 190px
+            display: flex;
+            flex-direction: column;
+            gap: clamp(0rem, -0.181rem + 0.77vw, 0.313rem); // 5px to 0px
+        }
+    }
+}

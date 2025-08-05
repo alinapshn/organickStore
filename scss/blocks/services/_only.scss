@@ -1,0 +1,46 @@
+.only {
+    background: url("../img/services/bg-only.jpg") center / cover no-repeat;
+
+    &__wrapper {
+        padding-top: clamp(3.125rem, 0.286rem + 12.11vw, 11.188rem); // 179px to 50px
+        padding-bottom: clamp(8.75rem, -0.009rem + 37.37vw, 33.625rem); // 538px to 140px
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: clamp(1.875rem, 0.682rem + 5.09vw, 3.125rem); // 50px to 30px
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        &-title {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        p {
+            max-width: 671px;
+        }
+    }
+
+    &__btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100%;
+        width: clamp(4.375rem, 2.168rem + 9.41vw, 6.688rem); // 107px to 70px
+        height: clamp(4.375rem, 2.168rem + 9.41vw, 6.688rem); // 107px to 70px
+        background: $color-mint;
+        box-shadow: -4px 10px 12px 0 $color-shadow-only;
+        padding: clamp(1.625rem, 1.386rem + 1.02vw, 1.875rem); // 30px to 26px
+        transition: all 0.3s ease;
+
+        &:active {
+            box-shadow: none;
+        }
+    }
+}

@@ -1,0 +1,121 @@
+.style {
+    &__wrapper {
+        padding-top: clamp(3.75rem, 2.43rem + 5.63vw, 7.5rem); // 120px to 60px
+        padding-bottom: clamp(1.875rem, 0.775rem + 4.69vw, 5rem); // 80px to 30px
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 250px;
+        max-width: 1294px;
+    }
+
+    &__item {
+        display: flex;
+        gap: 122px;
+
+        &-title {
+            width: 176px;
+        }
+    }
+
+    &__colors {
+        display: flex;
+        gap: clamp(1.25rem, 0.117rem + 4.83vw, 2.438rem); // 40px to 20px
+        flex-wrap: wrap;
+        max-width: 676px;
+
+        &-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: clamp(0.5rem, 0.023rem + 2.04vw, 1rem); // 16px to 8px
+
+            h6 {
+                font-weight: 500;
+                font-size: clamp(1rem, 0.761rem + 1.02vw, 1.25rem); // 20px to 16px
+            }
+        }
+
+        &-color {
+            border-radius: 11px;
+            width: clamp(5rem, 1.481rem + 15.01vw, 8.688rem); // 139px to 80px
+            height: clamp(5rem, 0.945rem + 17.3vw, 9.25rem); // 148px to 80px
+
+            &--main {
+                background: $color-main;
+            }
+
+            &--mint {
+                background: $color-mint;
+            }
+
+            &--yellow {
+                background: $color-yellow;
+            }
+
+            &--border {
+                background: $color-border-footer;
+            }
+
+            &--white {
+                background: $bg-main;
+            }
+
+            &--lmint {
+                background: $color-lmint;
+            }
+
+            &--grey {
+                background: $color-grey;
+            }
+        }
+    }
+
+    &__titles {
+        display: flex;
+        flex-direction: column;
+        gap: 70px;
+    }
+
+    &__list {
+        li {
+            &::marker {
+                font-weight: 700;
+            }
+        }
+    }
+
+    &__quotes {
+        max-width: 936px;
+    }
+
+    &__btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: clamp(1.25rem, -0.181rem + 6.11vw, 2.75rem); // 44px to 20px
+        max-width: 799px;
+    }
+
+    @media (max-width: 1250px) {
+        &__content {
+            gap: clamp(2.813rem, -0.468rem + 13.99vw, 6.25rem); // 100px to 45px
+        }
+
+        &__item {
+            flex-direction: column;
+            gap: clamp(1.875rem, 0.086rem + 7.63vw, 3.75rem); // 60px to 30px
+        }
+
+        &__colors {
+            justify-content: space-evenly;
+        }
+
+        &__titles {
+            gap: clamp(1.563rem, 0.668rem + 3.82vw, 2.5rem); // 40px to 25px
+        }
+    }
+}

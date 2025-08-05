@@ -1,0 +1,5 @@
+.products-shop {
+    &__wrapper {
+        padding: clamp(2.5rem, 1.4rem + 4.69vw, 5.625rem) 0 20px; // 90px to 40px
+    }
+}

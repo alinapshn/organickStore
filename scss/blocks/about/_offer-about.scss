@@ -1,0 +1,64 @@
+.offer-about {
+    background: $color-main;
+
+    &__wrapper {
+        padding: clamp(3.125rem, 0.088rem + 12.96vw, 11.75rem) 0; // 188px to 50px
+        margin-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 33px;
+        align-items: center;
+    }
+
+    &__title {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+
+        h2 {
+            color: $color-bwhite;
+        }
+    }
+
+    &__list {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        gap: 21px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        &-item {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: center;
+            flex: 0 0 auto;
+            scroll-snap-align: start;
+
+            h6 {
+                color: $color-bwhite;
+                font-weight: 500;
+            }
+        }
+
+        &-img {
+            height: 314px;
+            width: 334px;
+            border-radius: 30px;
+            overflow: hidden;
+            background: $color-bwhite;
+
+            img {
+                width: 100%;
+                max-height: 314px;
+                object-fit: contain;
+            }
+        }
+    }
+}

@@ -1,0 +1,66 @@
+.loc {
+    &__wrapper {
+        padding: clamp(2.5rem, 0.695rem + 7.7vw, 7.625rem) clamp(1.875rem, 0.158rem + 7.32vw, 6.75rem); // 122px to 40px, 108px to 30px
+        background: url("../img/contact/bg-location.jpg") center / cover no-repeat;
+        border-radius: clamp(1rem, 0.165rem + 3.56vw, 1.875rem); // 30px to 16px
+        overflow: hidden;
+        margin-top: clamp(3.125rem, 2.069rem + 4.51vw, 6.125rem); // 98px to 50px
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    &__content {
+        border-radius: clamp(1rem, 0.165rem + 3.56vw, 1.875rem); // 30px to 16px
+        padding: clamp(1.875rem, 0.921rem + 4.07vw, 2.875rem) clamp(1.875rem, 0.503rem + 5.85vw, 3.313rem); // 46px to 30px, 53px to 30px
+        background: $color-bwhite;
+        max-width: 514px;
+        display: flex;
+        flex-direction: column;
+        gap: clamp(0.625rem, 0.088rem + 2.29vw, 1.188rem); // 19px to 10px
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    &__item {
+        display: flex;
+        gap: 6px;
+        align-items: flex-start;
+
+        &-info {
+            max-width: 256px;
+        }
+
+        &-city {
+            font-weight: 700;
+        }
+    }
+
+    @media (max-width: 1023px) {
+        &__content {
+            width: 100%;
+            max-width: none;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__wrapper {
+            justify-content: center;
+        }
+
+        &__text {
+            &-info {
+                display: none;
+            }
+        }
+    }
+}

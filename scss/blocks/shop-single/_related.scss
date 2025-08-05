@@ -1,0 +1,86 @@
+.related {
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: clamp(1.25rem, 0.057rem + 5.09vw, 2.5rem); // 40px to 20px
+        padding: 7px 0 20px;
+    }
+    &__list {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: nowrap;
+        width: 100%;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    &__item {
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+        background: $bg-main;
+        border-radius: 30px; 
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 13px; 
+        padding: 30px; 
+        padding-bottom: 17px;
+        width: 100%;
+        max-width: 334px; 
+
+        &-img {
+            width: 100%;
+            height: auto;
+            max-height: 265px;
+            object-fit: contain;
+        }
+
+        &-var {
+            padding: 1px 12px; 
+            border-radius: 8px;
+            background: $color-main;
+            font-weight: 600;
+            font-size: 15px; 
+            text-align: center;
+            color: $color-bwhite;
+            align-self: start;
+        }
+
+        &-name {
+            font-family: $font-submain;
+            font-weight: 600;
+            font-size: 20px; 
+            color: $color-main;
+        }
+
+        &-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 13px;
+            border-top: 1px solid $color-line;
+        }
+
+        &-price {
+            font-weight: 700;
+            font-size: 18px;
+            color: $color-main;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+
+            span {
+                font-weight: 600;
+                font-size: 15px; 
+                text-decoration: line-through;
+                color: $color-span;
+            }
+        }
+    }
+}

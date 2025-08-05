@@ -1,0 +1,120 @@
+.offer {
+    background: $color-main;
+    // padding: 200px 0;
+    padding: clamp(3.438rem, -1.799rem + 22.34vw, 12.5rem) 0; // 200px to 55px
+    // padding: clamp(2.5rem, -3.278rem + 24.65vw, 12.5rem) 0; // 200px to 40px
+
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    &__header {
+        display: flex;
+        justify-content: space-between;
+
+        a {
+            display: flex;
+            align-self: end;
+        }
+    }
+
+    &__title {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        h2 {
+            color: $color-bwhite;
+        }
+    }
+
+    &__list {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        flex-wrap: nowrap;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    &__item {
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+        background: $bg-main;
+        border-radius: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 13px;
+        padding: 30px;
+        padding-bottom: 17px;
+        width: 100%;
+        max-width: 335px;
+
+        &-img {
+            width: 100%;
+            height: auto;
+            max-height: 265px;
+            object-fit: contain;
+        }
+
+        &-var {
+            padding: 1px 12px;
+            border-radius: 8px;
+            background: $color-main;
+            font-weight: 600;
+            font-size: 15px;
+            text-align: center;
+            color: $color-bwhite;
+            align-self: start;
+        }
+
+        &-name {
+            font-family: $font-submain;
+            font-weight: 600;
+            font-size: 20px;
+            color: $color-main;
+        }
+
+        &-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 13px;
+            border-top: 1px solid $color-line;
+        }
+
+        &-price {
+            font-weight: 700;
+            font-size: 18px;
+            color: $color-main;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+
+            span {
+                font-weight: 600;
+                font-size: 15px;
+                text-decoration: line-through;
+                color: $color-span;
+            }
+        }
+    }
+
+    @media (max-width: 1023px) {
+        &__header {
+            flex-direction: column;
+            gap: 12px;
+
+            a {
+                align-self: start;
+            }
+        }
+    }
+}

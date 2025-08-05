@@ -1,0 +1,34 @@
+.farm {
+    &__wrapper {
+        padding-top: clamp(12.5rem, 10.629rem + 7.98vw, 17.813rem); // 285px to 200px
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__content {
+        max-width: 936px;
+        display: flex;
+        flex-direction: column;
+        gap: clamp(1.563rem, 1.264rem + 1.27vw, 1.875rem); // 30px to 25px
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(0.938rem, 0.401rem + 2.29vw, 1.5rem); // 24px to 15px
+    }
+
+    &__img {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(0.625rem, 0.088rem + 2.29vw, 1.188rem); // 19px to 10px
+        align-items: center;
+
+        img {
+            border-radius: clamp(0.625rem, 0.029rem + 2.54vw, 1.25rem); // 20px to 10px
+            overflow: hidden;
+        }
+    }
+}

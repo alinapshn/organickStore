@@ -1,0 +1,22 @@
+.team {
+    &__wrapper {
+        padding-top: clamp(3.125rem, 0.33rem + 11.92vw, 11.063rem); // 177px to 50px
+        padding-bottom: clamp(3.125rem, -0.22rem + 14.27vw, 12.625rem); // 202px to 50px
+        display: flex;
+        flex-direction: column;
+        gap: clamp(1.563rem, 0.549rem + 4.33vw, 2.625rem); // 42px to 25px
+        align-items: center;
+    }
+
+    &__info {
+        text-align: center;
+    }
+
+    &__title {
+        padding-bottom: 16px;
+    }
+
+    &__text {
+        max-width: 852px;
+    }
+}

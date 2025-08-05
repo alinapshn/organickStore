@@ -1,0 +1,50 @@
+.eco {
+    &__container {
+        padding: 0;
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: center;
+    }
+
+    &__content {
+        margin: 104px 0;
+        margin-left: -220px;
+        padding: 77px 89px;
+        background: $color-bwhite;
+        border-radius: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 35px;
+        width: 100%;
+        max-width: 789px;
+    }
+
+    &__text {
+        display: flex;
+        flex-direction: column;
+        max-width: 620px;
+        gap: 8px;
+    }
+
+    @media (max-width: 1439px) {
+        &__wrapper {
+            background: url("../img/index/bg-eco.jpg") center / cover no-repeat;
+
+            img {
+                display: none;
+            }
+        }
+
+        &__content {
+            background: $bg-content-media;
+            margin-left: 0;
+        }
+    }
+
+    @media (max-width: 767px){
+        display: none;
+    }
+}

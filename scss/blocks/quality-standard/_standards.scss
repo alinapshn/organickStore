@@ -1,0 +1,153 @@
+.standards {
+    &__wrapper {
+        padding: clamp(3.125rem, 0.22rem + 12.39vw, 11.375rem) 0 11px; // 182px to 50px
+        display: flex;
+        flex-direction: column;
+        gap: clamp(2.5rem, 1.664rem + 3.57vw, 4.875rem); // 78px to 40px
+        align-items: center;
+    }
+
+    &__content {
+        width: 100%;
+        max-width: 936px;
+        display: flex;
+        flex-direction: column;
+        gap: clamp(1.875rem, 0.995rem + 3.76vw, 4.375rem); // 70px to 30px
+    }
+
+    &__title {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    &__item {
+        display: flex;
+        gap: 20px;
+
+        &-img {
+            box-shadow: 0 4px 4px 0 $color-shadow-standard;
+            border-radius: clamp(1rem, 0.714rem + 0.6vw, 1.25rem); // 20px to 16px
+            overflow: hidden;
+            width: 100%;
+            max-width: 379px;
+        }
+
+        &-info {
+            border-radius: clamp(1rem, 0.714rem + 0.6vw, 1.25rem); // 20px to 16px
+            padding: clamp(2.188rem, 0.188rem + 4.17vw, 3.938rem) clamp(1.875rem, 0.804rem + 2.23vw, 2.813rem); // 63px to 35px, 45px to 30px
+            background: $bg-main;
+            max-width: clamp(26rem, 17.357rem + 18.01vw, 33.563rem); // 537px to 416px
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+
+            h6 {
+                font-weight: 500;
+            }
+        }
+    }
+
+    &__farm {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(1.875rem, 1.237rem + 2.72vw, 3.688rem); // 59px to 30px
+
+        &-title {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+        }
+
+        &-list {
+            display: flex;
+            gap: 28px;
+        }
+
+        &-item {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            border-radius: 100px;
+            padding: 15px 53px 15px 17px;
+            background: $bg-main;
+        }
+
+        &-number {
+            border-radius: 100%;
+            background: $color-mint;
+            padding: 20px;
+            color: $color-bwhite;
+            font-weight: 700;
+        }
+
+        &-title {
+            font-weight: 600;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__list {
+            flex-direction: row;
+            justify-content: space-between;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        &__item {
+            flex: 0 0 auto;
+            scroll-snap-align: start;
+            border-radius: clamp(1.125rem, 0.409rem + 3.05vw, 1.875rem); // 30px to 18px
+
+            &:first-child {
+                background: url("../img/quality-standard/organic.jpg") center / cover no-repeat;
+            }
+
+            &:last-child {
+                background: url("../img/quality-standard/produce.jpg") center / cover no-repeat;
+                flex-direction: row-reverse;
+            }
+
+            &-img {
+                display: none;
+            }
+
+            &-info {
+                background: $bg-content-media;
+                padding: clamp(2rem, 0.927rem + 4.58vw, 3.125rem); // 50px to 32px
+                margin: 20px;
+                border-radius: clamp(1.125rem, 0.409rem + 3.05vw, 1.875rem); // 30px to 18px
+                width: 100%;
+                max-width: clamp(19.5rem, 7.334rem + 51.91vw, 32.25rem); // 516px to 312px
+            }
+        }
+
+        &__farm {
+            &-list {
+                justify-content: space-between;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                width: 100%;
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+            }
+
+            &-item {
+                flex: 0 0 auto;
+                scroll-snap-align: start;
+            }
+        }
+    }
+}

@@ -1,0 +1,54 @@
+.licenses {
+    &__wrapper {
+        padding: clamp(3.125rem, 0.924rem + 9.39vw, 9.375rem) 0 30px; // 150px to 50px
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+        width: 100%;
+        max-width: 1255px;
+    }
+
+    &__item {
+        display: flex;
+        justify-content: space-between;
+        gap: 139px;
+
+        &-text {
+            max-width: 831px;
+            display: flex;
+            flex-direction: column;
+            gap: 45px;
+
+            span {
+                font-weight: 700;
+            }
+        }
+
+        &-info {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+        }
+    }
+
+    @media (max-width: 1285px) {
+        &__content {
+            gap: clamp(2.188rem, 1.293rem + 3.82vw, 3.125rem); // 50px to 35px
+        }
+
+        &__item {
+            flex-direction: column;
+            gap: clamp(0.938rem, 0.043rem + 3.82vw, 1.875rem); // 30px to 15px
+
+            &-text {
+                max-width: none;
+                gap: clamp(0.938rem, 0.341rem + 2.54vw, 1.563rem); // 25px to 15px
+            }
+        }
+    }
+}

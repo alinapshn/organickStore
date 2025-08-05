@@ -1,0 +1,207 @@
+.grow {
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: clamp(1.563rem, 0.668rem + 3.82vw, 2.5rem); // 40px to 25px
+        padding: clamp(3.125rem, -0.22rem + 14.27vw, 12.625rem) 0; // 202px to 50px
+    }
+
+    &__title {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        h2 {
+            max-width: 482px;
+        }
+    }
+
+    &__content {
+        display: flex;
+        align-items: center;
+        margin-top: -73px;
+        margin-bottom: -90px;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(0.938rem, -0.494rem + 6.11vw, 2.438rem); // 39px to 15px
+
+        &--left {
+            text-align: right;
+            justify-content: flex-end;
+            margin-right: -67px;
+        }
+
+        &--right {
+            text-align: left;
+            justify-content: flex-start;
+            margin-left: -67px;
+        }
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        max-width: 396px;
+
+        &-img {
+            position: relative;
+            max-width: 56px;
+
+            &::before {
+                content: "";
+                position: absolute;
+                width: 24px;
+                height: 24px;
+                border-radius: 100%;
+                background: $color-lyellow;
+            }
+
+            img {
+                position: relative;
+                z-index: 1;
+            }
+
+            &--bottle {
+                align-self: flex-end;
+
+                &::before {
+                    content: "";
+                    bottom: -11px;
+                    right: -5px;
+                }
+            }
+
+            &--store {
+                align-self: flex-end;
+
+                &::before {
+                    content: "";
+                    bottom: -3px;
+                    right: -2px;
+                }
+            }
+
+            &--delivery {
+                align-self: flex-end;
+
+                &::before {
+                    content: "";
+                    bottom: -3px;
+                    right: -4px;
+                }
+            }
+
+            &--natural {
+                &::before {
+                    content: "";
+                    bottom: 0px;
+                    left: 0px;
+                }
+            }
+
+            &--bag {
+                &::before {
+                    content: "";
+                    bottom: -2px;
+                    left: -3px;
+                }
+            }
+
+            &--radish {
+                &::before {
+                    content: "";
+                    bottom: -5px;
+                    left: -4px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 1218px) {
+        &__content {
+            background: url("../img/services/pistachios.png") center / cover no-repeat;
+            margin-top: 0;
+            margin-bottom: 0;
+            gap: 30px;
+        }
+
+        &__img {
+            display: none;
+        }
+
+        &__list {
+            &--left {
+                margin-right: 0;
+            }
+
+            &--right {
+                margin-left: 0;
+            }
+        }
+
+        &__item {
+            background: $bg-content-media;
+            padding: clamp(2rem, 0.927rem + 4.58vw, 3.125rem); // 50px to 32px
+            border-radius: clamp(1.125rem, 0.409rem + 3.05vw, 1.875rem); // 30px to 18px
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__wrapper {
+            background: url("../img/services/pistachios.png") center / contain no-repeat;
+        }
+
+        &__content {
+            width: 100%;
+            background: none;
+            justify-content: space-between;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        &__list {
+            flex-direction: row;
+            flex: 0 0 auto;
+            scroll-snap-align: start;
+
+            &--left {
+                text-align: left;
+                justify-content: flex-start;
+            }
+        }
+
+        &__item {
+            max-width: 349px;
+
+            &-img {
+                &--bottle {
+                    align-self: flex-start;
+
+                    &::before {
+                        content: "";
+                        bottom: -4px;
+                        right: -5px;
+                    }
+                }
+
+                &--store {
+                    align-self: flex-start;
+                }
+
+                &--delivery {
+                    align-self: flex-start;
+                }
+            }
+        }
+    }
+}

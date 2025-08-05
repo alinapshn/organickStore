@@ -1,0 +1,5 @@
+.blog {
+    &__wrapper {
+        padding-top: clamp(3.125rem, 1.585rem + 6.57vw, 7.5rem); // 120px tp 50px
+    }
+}

@@ -1,0 +1,67 @@
+.prediction {
+    background: url("../img/portfolio-single/bg-main.png") center / cover no-repeat;
+    height: clamp(23.125rem, 11.505rem + 49.58vw, 56.125rem); // 898px to 370px
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+
+    &__wrapper {
+        margin-bottom: -168px;
+        display: flex;
+        box-shadow: 0 14px 36px 0 $colot-shadow-prediction;
+        border-radius: clamp(1.25rem, 0.654rem + 2.54vw, 1.875rem); // 30px to 20px
+        overflow: hidden;
+        width: 100%;
+        max-width: 1400px;
+    }
+
+    &__info {
+        padding: clamp(1.5rem, -0.107rem + 6.85vw, 6.063rem) clamp(1.5rem, 0.224rem + 5.45vw, 5.125rem); // 97px to 24px, 
+        background: $color-bwhite;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        &-text {
+            max-width: 726px;
+        }
+    }
+
+    &__prop {
+        padding: clamp(1.688rem, -0.073rem + 7.51vw, 6.688rem) clamp(1.875rem, 0.092rem + 7.61vw, 6.938rem); // 107px to 27px, 111px to 30px
+        background: $color-white;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        &-block {
+            display: flex;
+            gap: 13px;
+
+            h6 {
+                font-weight: 500;
+                width: 121px;
+                display: flex;
+                justify-content: space-between;
+
+                &::after {
+                    content: ":";
+                }
+            }
+        }
+    }
+
+    @media (max-width: 1425px) {
+        &__wrapper {
+            flex-direction: column;
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__info {
+            &-text {
+                display: none;
+            }
+        }
+    }
+}

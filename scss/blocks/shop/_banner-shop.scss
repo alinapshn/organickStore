@@ -1,0 +1,9 @@
+.banner-shop {
+    background:
+        url("../img/shop/bg_patterns.png") center / cover no-repeat,
+        url("../img/shop/bg_image.png") center / cover no-repeat;
+
+    &__title {
+        text-align: center;
+    }
+}

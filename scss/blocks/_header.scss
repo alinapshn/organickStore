@@ -1,0 +1,136 @@
+.header {
+    &__container {
+        max-width: 1626px;
+    }
+
+    &__nav {
+        padding: clamp(1.875rem, 1.017rem + 3.66vw, 4.313rem) 0; // 69px to 30px
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        justify-content: space-between;
+        color: $color-main;
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: clamp(2.188rem, -2.949rem + 6.47vw, 2.875rem); // 46px to 35px
+
+        &-item {
+            font-family: $font-submain;
+            font-weight: 700;
+            font-size: 20px;
+
+            &--pages {
+                display: flex;
+                align-items: center;
+                gap: 3px;
+            }
+        }
+    }
+
+    &__btns {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+
+        &-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+
+            button {
+                border-radius: 100%;
+                width: 56px;
+                height: 56px;
+            }
+
+            &:first-child {
+                background: $color-white;
+                border-radius: 36px;
+                padding: 5px 6px 5px 23px;
+                width: 100%;
+                max-width: 376px;
+
+                button {
+                    background: $color-mint;
+                }
+            }
+
+            &:nth-child(2) {
+                border-radius: 33px;
+                border: 1px solid $color-border;
+                padding: 5px 23px 5px 6px;
+                width: 100%;
+                max-width: 161px;
+
+                button {
+                    background: $color-main;
+                }
+
+                p {
+                    font-family: $font-submain;
+                    font-weight: 600;
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+
+    &__burger {
+        display: none;
+    }
+
+    @media (max-width: 1270px) {
+        &__list {
+            display: none;
+        }
+
+        &__btns {
+            &-item {
+                input {
+                    display: none;
+                }
+
+                &:first-child {
+                    width: auto;
+                    padding: 0;
+                    background: none;
+                }
+
+                &:nth-child(2) {
+                    border-radius: 33px;
+                    border: none;
+                    padding: 0;
+
+                    p {
+                        display: none;
+                    }
+                }
+            }
+        }
+
+        &__burger {
+            display: block;
+            width: 100%;
+            max-width:clamp(1.813rem, 0.896rem + 3.91vw, 4rem); //64px to 29px
+        }
+    }
+
+    @media (max-width: 768px) {
+        &__btns {
+            &-item {
+                display: none;
+            }
+        }
+    }
+}

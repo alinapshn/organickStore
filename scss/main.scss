@@ -1,0 +1,96 @@
+// fonts
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wdth,wght@75..100,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Yellowtail&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+// base
+@import "./base/reset";
+@import "./base/vars";
+@import "./base/mixins";
+@import "./base/base";
+
+// blocks
+@import "./blocks/header";
+@import "./blocks/subscribe";
+@import "./blocks/footer";
+
+//index
+@import "./blocks/index/info-index";
+@import "./blocks/index/banners";
+@import "./blocks/index/about-index";
+@import "./blocks/index/products";
+@import "./blocks/index/testimonial";
+@import "./blocks/index/offer-index";
+@import "./blocks/index/eco";
+@import "./blocks/index/organick";
+@import "./blocks/index/news";
+
+//about
+@import "./blocks/about/banner-about";
+@import "./blocks/about/about-us";
+@import "./blocks/about/choose";
+@import "./blocks/about/team";
+@import "./blocks/about/offer-about";
+
+// shop
+@import "./blocks/shop/banner-shop";
+@import "./blocks/shop/products-shop";
+
+// shop - single
+@import "./blocks/shop-single/banner-shop-single";
+@import "./blocks/shop-single/card";
+@import "./blocks/shop-single/related";
+
+// services
+@import "./blocks/services/banner-services";
+@import "./blocks/services/grow";
+@import "./blocks/services/only";
+
+// quality standard
+@import "./blocks/quality-standard/banner-q-standard";
+@import "./blocks/quality-standard/standards";
+
+// portfolio
+@import "./blocks/portfolio/banner-portfolio";
+@import "./blocks/portfolio/projects";
+
+// portfolio - single
+@import "./blocks/portfolio-single/prediction";
+@import "./blocks/portfolio-single/farm";
+
+// team
+@import "./blocks/team/banner-team";
+@import "./blocks/team/experts";
+
+// news
+@import "./blocks/news/banner-news";
+@import "./blocks/news/blog";
+
+// news - single
+@import "./blocks/news-single/prediction-news";
+@import "./blocks/news-single/info-news";
+
+// contact
+@import "./blocks/contact/banner-contact";
+@import "./blocks/contact/connect";
+@import "./blocks/contact/loc";
+@import "./blocks/contact/send";
+
+// 404
+@import "./blocks/404/warning";
+
+// licenses
+@import "./blocks/licenses/banner-licenses";
+@import "./blocks/licenses/licenses";
+
+// changelog
+@import "./blocks/changelog/banner-changelog";
+@import "./blocks/changelog/changelog";
+
+//protected
+@import "./blocks/protected/banner-protected";
+@import "./blocks/protected/protected";
+
+// style guide
+@import "./blocks/style-guide/banner-style";
+@import "./blocks/style-guide/style";

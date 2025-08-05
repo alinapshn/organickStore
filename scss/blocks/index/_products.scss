@@ -1,0 +1,16 @@
+.products {
+    &__wrapper {
+        padding: clamp(2.5rem, -2.411rem + 20.96vw, 11rem) 0 clamp(2.5rem, -3.278rem + 24.65vw, 12.5rem); // 176px to 40px, 200px to 40px
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &__title {
+        margin: 8px 0 clamp(1.563rem, 1.021rem + 2.31vw, 2.5rem); // 40px to 25px
+    }
+
+    &__btn {
+        margin-top: clamp(2.5rem, -0.461rem + 12.63vw, 7.625rem); // 122px to 40px
+    }
+}

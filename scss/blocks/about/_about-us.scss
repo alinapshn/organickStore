@@ -1,0 +1,121 @@
+.about-us {
+    &__wrapper {
+        display: flex;
+        align-items: center;
+        padding-top: clamp(3.125rem, -0.374rem + 14.93vw, 13.063rem); // 209px too 40px
+        padding-bottom: clamp(2.5rem, 0.233rem + 9.67vw, 8.938rem); // 143px to 40px
+    }
+
+    &__img {
+        width: 100%;
+        height: 100%;
+        max-width: 738px;
+        max-height: 738px;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(0.938rem, 0.211rem + 3.1vw, 3rem); // 48px to 15px
+
+        a {
+            align-self: start;
+        }
+    }
+
+    &__text {
+        p {
+            padding-bottom: 8px;
+        }
+
+        h2 {
+            padding-bottom: 14px;
+            max-width: 505px;
+        }
+        &-info {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+    }
+
+    &__list {
+        display: flex;
+        gap: 65px;
+        padding-bottom: 10px;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+
+        h6 {
+            font-weight: 500;
+        }
+
+        &-icon {
+            background: $color-bwhite;
+            border-radius: 20px;
+            position: relative;
+
+            &::before {
+                content: "";
+                position: absolute;
+                width: 24px;
+                height: 24px;
+                border-radius: 100%;
+                background: $color-lyellow;
+            }
+
+            img {
+                position: relative;
+                z-index: 1;
+            }
+        }
+    }
+
+    @media (max-width: 1439px) {
+        &__wrapper {
+            flex-direction: column;
+            align-items: center;
+            background: url("../img/about/ig-about.png") center / contain no-repeat;
+        }
+
+        &__img {
+            display: none;
+        }
+
+        &__content {
+            background: $bg-content-media;
+            padding: clamp(2rem, 0.927rem + 4.58vw, 3.125rem); // 50px to 32px
+            border-radius: clamp(1.125rem, 0.409rem + 3.05vw, 1.875rem); // 30px to 18px
+            width: 100%;
+            max-width: 702px;
+        }
+
+        &__list {
+            flex-direction: column;
+            gap: clamp(0.938rem, 0.043rem + 3.82vw, 1.875rem); // 30px to 15px
+        }
+
+        &__item {
+            &-icon {
+                width: 80px;
+                height: 80px;
+                padding: 18px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    }
+
+    @media (max-width: 767px) {
+        &__text {
+            &-info {
+                display: none;
+            }
+        }
+    }
+}
